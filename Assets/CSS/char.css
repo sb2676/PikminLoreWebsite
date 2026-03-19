@@ -1,0 +1,256 @@
+.image-container {
+    position: relative;
+    display: inline-block; 
+    margin: 20px;
+    text-align: center;
+    cursor: pointer;
+}
+  header{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-size: 40px;
+   text-align: center;
+   grid-area: hd;
+   margin-bottom: 20px;
+  }
+
+  .head{
+    display: block;
+    margin: 0 auto;
+    height: 6%;
+    width: 30%;
+
+  }
+  footer{
+    grid-area: foot;
+  }
+.sidebar{
+    grid-area: 'bar';
+}
+
+ /*purple Pikmin decor*/
+ #purple {
+    background: #c3bef0; 
+    color: #9b21ff; 
+    grid-area: purpleP;
+  } 
+  #blue{
+    grid-area: blueP;
+    background-color: #bbe4e9;
+    color:  #79c2d0; 
+  }
+
+ /*yellow Pikmin decor*/
+
+
+ #yellow {
+    background: #fffccc; 
+    color: #867e0a; 
+    grid-area: yellowP;
+
+  }
+
+/*red Pikmin decor*/
+  #red {
+    background-color: #f0ab8d; 
+    color: #eb2632;
+    grid-area: redP;
+  }
+/*White Pikmin decor*/
+    #white{
+        background-color: #e6e6e6; 
+        color: #e70000;
+        grid-area: whiteP;
+    }
+
+/*Glow Pikmin decor*/
+    #glow{
+        color: #004a2f; 
+        background: #e0ffcd;
+        grid-area: glow;
+    }
+/*pink Pikmin decor*/
+    #pink{
+        background: #ffc9d794; 
+        color: #c86b85;
+        grid-area: pinkP;
+    }
+/*rock Pikmin decor*/
+    #rock{
+        color: #5c5470; 
+        background: #dbd8e3;
+        grid-area: rock;
+
+    }
+/*bulpin Pikmin decor*/
+    #bulbmin{
+        color: #feffdf;
+        background: #fb6a6a;
+        grid-area: bulb; 
+    }
+   /*Ice Pikmin decor*/
+    #ice{
+        background: #dbfffe; 
+        color:  #83d9ef;
+        grid-area: ice;
+        }  
+
+  
+@media (min-width: 1025px) {
+    .grid-container
+{
+    display: grid;
+    grid-template-areas: 
+    'hd hd' 
+    'redP .'
+    'blueP .'
+    'yellowP .'
+    'purpleP .'
+    'whiteP .'
+    'glow .'
+    'pinkP .'
+    'rock . '
+    'bulb . '
+    'ice . '
+    'foot foot'
+    ;
+    }
+.image-container {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    max-width: 50%;
+    cursor: pointer;
+    margin: 0 auto;
+
+}
+
+
+.hover-text 
+{
+    position: relative; 
+    margin: 10px auto;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%; 
+    box-sizing: border-box; 
+}
+img{
+    max-height: 270px;
+}
+p{
+    font-size: 80%;
+}
+}
+
+
+
+@media (min-width: 700px){
+
+    .grid-container
+{
+    display: grid;
+    grid-template-areas: 
+    'hd hd' 
+    'redP .'
+    'blueP .'
+    'yellowP .'
+    'purpleP .'
+    'whiteP .'
+    'glow .'
+    'pinkP .'
+    'rock . '
+    'bulb . '
+    'ice . '
+    'foot foot'
+    ;
+    }
+.image-container {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    width: 70%;
+    cursor: pointer;
+    margin: 0 auto;
+}
+
+
+.hover-text 
+{
+    position: relative; 
+    margin: 10px auto;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%; 
+    box-sizing: border-box; 
+}
+img{
+    max-height: 270px;
+}
+p{
+    font-size: 80%;
+}
+
+}
+
+
+@media (max-width:700px) {
+    #red.image-container{
+        width: 80%;
+
+    }
+.image-container {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    width: 80%;
+    cursor: pointer;
+    margin-left: auto;
+    margin-right: auto;
+ 
+   
+}
+    .grid-container
+{ 
+    
+    display: grid;
+    grid-template-areas: 
+    'hd' 
+    'redP'
+    'blueP'
+    'yellowP'
+    'purpleP'
+    'whiteP'
+    'glow'
+    'pinkP'
+    'rock'
+    'bulb'
+    'ice'
+    'foot'
+    ;
+    
+    }
+
+    .hover-image {
+        max-width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+
+.hover-text 
+{
+    position: relative; 
+    margin: 10px auto;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%; 
+    box-sizing: border-box; 
+}
+img{
+    max-height: 270px;
+}
+p{
+    font-size: 80%;
+}
+}
+    
+

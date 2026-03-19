@@ -1,0 +1,47 @@
+h1{
+    font-family: fantasy;
+    font-weight: lighter;
+    text-align: center;
+    color: hsl(106, 17%, 52%);
+}
+p{
+    margin: 20px;
+    text-align: center;
+    font-size: larger;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.olimar{
+    width:20%;
+    height: auto;
+}
+.spaceman{
+    width:16%
+}
+.onion{
+    width:60%;
+    max-width: 60%;
+    height: auto;
+    margin: 0 auto;
+}
+figure{
+    text-align: center;
+    font-size: small;
+    font-style: italic;
+}
+footer{
+    display: block;
+    height: 20px;
+  
+}
+
+
+  
+  @media screen and (max-width: 537px) {
+    .onion{
+        width:90%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+  }
